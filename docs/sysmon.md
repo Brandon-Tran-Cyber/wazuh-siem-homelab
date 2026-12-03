@@ -5,7 +5,7 @@ Author: Brandon Tran
 Part of a collaborative Mini SOC coursework project with Michal, April 2026.
 
 ## Implementation
-Windows 11 endpoint at 192.168.25.11. Sysmon was installed using the SwiftOnSecurity configuration, and the service was verified running using `sc.exe query sysmon64`. The Wazuh agent collected Microsoft-Windows-Sysmon/Operational events.
+Windows 11 endpoint at WINDOWS-ENDPOINT. Sysmon was installed using the SwiftOnSecurity configuration, and the service was verified running using `sc.exe query sysmon64`. The Wazuh agent collected Microsoft-Windows-Sysmon/Operational events.
 
 ## Validation
 Controlled process activity included `whoami`, `ipconfig` and `notepad.exe`. Event Viewer was filtered to Event ID 1 (Process Create).
@@ -28,3 +28,8 @@ Process creation is telemetry, not proof of malicious activity. Original screens
 - Wazuh lab build report, April 2026.
 - [Microsoft Sysmon](https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon)
 - [SwiftOnSecurity configuration](https://github.com/SwiftOnSecurity/sysmon-config)
+
+Original lab addresses are replaced with role labels for public documentation. Prior Git commits may retain earlier values.
+
+## Recommended event correlation
+Compare Event ID 1 timestamps, process GUID, image, command line and parent image between Event Viewer and Wazuh. Treat process execution as context rather than a standalone malicious verdict. This is a proposed validation workflow.
