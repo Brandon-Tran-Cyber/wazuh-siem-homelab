@@ -23,10 +23,16 @@ flowchart LR
 | Ubuntu enrollment | Agent displayed as Active | Passed |
 | Sysmon integration | Microsoft-Windows-Sysmon/Operational telemetry collected, including process command-line and parent-child context | Passed |
 | Suricata integration | JSON events recorded in eve.json and TCP SYN scan alerts displayed in Wazuh | Passed |
-| File creation | File added to the system alert | Passed |
-| File modification | Integrity checksum changed alert | Passed |
-| File deletion | File deleted alert | Passed |
+| Windows file creation | File added to the system alert | Passed |
+| Windows file modification | Integrity checksum changed alert | Passed |
+| Windows file deletion | File deleted alert | Passed |
 | Linux failed-login detection | Exact observed result not available in build report | Unverified |
+
+## Technical documentation
+- [Implementation, architecture and troubleshooting](docs/implementation-and-troubleshooting.md)
+- [Telemetry configuration examples](configs/README.md)
+
+Ubuntu FIM was configured and exercised; individual Linux file alert outcomes are not enumerated in the original report.
 
 ## Findings
 Both endpoint agents reported to the Wazuh manager. Sysmon telemetry provided visibility into command discovery and suspicious shell activity. Suricata events provided network detection visibility. File integrity monitoring detected creation, modification and deletion events.
