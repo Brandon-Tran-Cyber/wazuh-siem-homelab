@@ -5,7 +5,7 @@ Author: Brandon Tran
 Part of a collaborative Mini SOC coursework project with Michal, April 2026.
 
 ## Environment
-Suricata 7.0.3 on Ubuntu (192.168.25.24), Kali test host (192.168.25.25), Wazuh manager (192.168.25.10). VMware host-only VMnet1 and NAT VMnet8.
+Suricata 7.0.3 on Ubuntu (UBUNTU-ENDPOINT), Kali test host (TEST-HOST), Wazuh manager (MANAGER). VMware host-only VMnet1 and NAT VMnet8.
 
 ## Original custom rules
 The following rules are transcribed from the SOC Word report, page 4.
@@ -36,3 +36,8 @@ The SSH and FTP rules match established TCP traffic to service ports, not authen
 - Wazuh lab build report, April 2026.
 
 Original screenshots remain unpublished. All testing was performed in the authorized lab.
+
+Original lab addresses are replaced with role labels for public documentation. Prior Git commits may retain earlier values.
+
+## Recommended rule validation
+Validate configuration syntax before restart, generate authorized test traffic, compare fast.log with eve.json, and correlate matching SID and timestamp in Wazuh. These are proposed repeatability checks, not additional observed results.
