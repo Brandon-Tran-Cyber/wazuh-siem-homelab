@@ -33,3 +33,10 @@ Original lab addresses are replaced with role labels for public documentation. P
 
 ## Recommended event correlation
 Compare Event ID 1 timestamps, process GUID, image, command line and parent image between Event Viewer and Wazuh. Treat process execution as context rather than a standalone malicious verdict. This is a proposed validation workflow.
+
+
+## Technical evidence
+
+![Redacted screenshot from the collaborative April 2026 SOC presentation showing Sysmon Event ID 1 (process creation). This demonstrates endpoint telemetry, not malicious execution.](../sysmon-event-1.png)
+
+*Redacted screenshot from the collaborative April 2026 SOC presentation showing Sysmon Event ID 1 (process creation). This demonstrates endpoint telemetry, not malicious execution.*
