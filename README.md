@@ -2,7 +2,11 @@
 
 **Author: Brandon Tran**
 
-Original Mini SOC coursework was a collaborative project with Michal.
+Term 1 — Winter 2026 | Collaborative academic Mini SOC project with Michal.
+
+## Project overview
+
+This repository documents one integrated academic SOC lab, with separate technical notes for endpoint and network telemetry.
 
 ## Objective
 Implement centralized endpoint monitoring, network intrusion detection and file integrity monitoring in an authorized virtual lab.
