@@ -26,7 +26,8 @@ flowchart LR
 | Windows file creation | File added to the system alert | Passed |
 | Windows file modification | Integrity checksum changed alert | Passed |
 | Windows file deletion | File deleted alert | Passed |
-| Linux failed-login detection | Exact observed result not available in build report | Unverified |
+| Suricata SSH network detection | Archived terminal screenshot shows SSH Login Attempt Detected (custom SID 1000002) | Passed |
+| Suricata suspicious DNS detection | Archived terminal screenshot shows Suspicious DNS Query Detected | Passed |
 
 ## Technical documentation
 - [Implementation, architecture and troubleshooting](docs/implementation-and-troubleshooting.md)
@@ -38,7 +39,7 @@ Ubuntu FIM was configured and exercised; individual Linux file alert outcomes ar
 Both endpoint agents reported to the Wazuh manager. Sysmon telemetry provided visibility into command discovery and suspicious shell activity. Suricata events provided network detection visibility. File integrity monitoring detected creation, modification and deletion events.
 
 ## Evidence and limitations
-Results are documented in my Wazuh lab build report. Sanitized screenshots and raw event records have not yet been published here. These results describe the previous lab deployment, not a fresh test of the current environment. All testing was scoped to authorized lab systems.
+Results are documented in my Wazuh lab build report and archived Suricata terminal screenshots. SSH network detection does not establish failed SSH authentication or confirm forwarding of that specific alert into Wazuh; those outcomes remain outside the verified scope. Sanitized screenshots and raw event records have not yet been published here. These results describe the previous lab deployment, not a fresh test of the current environment. All testing was scoped to authorized lab systems.
 
 ## References
 - [Wazuh documentation](https://documentation.wazuh.com/current/)
